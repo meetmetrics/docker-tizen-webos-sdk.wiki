@@ -14,6 +14,22 @@ tu_tizen_docker         TZ4.6        aba5b9808a97   21 minutes ago   1.64GB
 tu_tizen_docker         Dockerfile   785ed4ba5706   2 days ago       1.58GB
 ```
 
+## Build our project
+
+```json
+    "build": "ng build --optimization=false --outputHashing=none",
+    "build:staging": "ng build --configuration staging --optimization=false --outputHashing=none",
+    "build:prod": "ng build --configuration production --optimization=false --outputHashing=none",
+    "tizen:package": "cd dist/mm-tv-player && tizen build-web && tizen package -t wgt -- .buildResult/",
+    "build:wrap:tizen": "npm run build && npm run tizen:package && cp sssp_config.xml dist/mm-tv-player/.buildResult/",
+    "build:staging:wrap:tizen": "npm run build:staging && npm run tizen:package && cp sssp_config.xml dist/mm-tv-player/.buildResult/",
+    "build:prod:wrap:tizen": "npm run build:prod && npm run tizen:package && cp sssp_config.xml dist/mm-tv-player/.buildResult/",
+    "tizen:run:5.5": "cd dist/mm-tv-player && tizen install -- .buildResult -n MeetMetricsTvPlayer.wgt -t T-samsung-5.5-x86 && tizen run -p ZJ7cdxNYvQ.Spectroo -t T-samsung-5.5-x86",
+    "tizen:run:6.0": "cd dist/mm-tv-player && tizen install -- .buildResult -n MeetMetricsTvPlayer.wgt -t T-samsung-6.0-x86 && tizen run -p ZJ7cdxNYvQ.Spectroo -t T-samsung-6.0-x86",
+    "tizen:run:6.5": "cd dist/mm-tv-player && tizen install -- .buildResult -n MeetMetricsTvPlayer.wgt -t T-samsung-6.5-x86 && tizen run -p ZJ7cdxNYvQ.Spectroo -t T-samsung-6.5-x86",
+    "test": "ng test",
+```
+
 ## Tizen CLI Info
 
 https://docs.tizen.org/application/tizen-studio/tizen-core/tizen-core-cli/
