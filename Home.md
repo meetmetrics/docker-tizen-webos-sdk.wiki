@@ -1,5 +1,18 @@
 Welcome to the docker-tizen-webos-sdk wiki!
 
+## Build & Run Docker Container
+
+```bash
+# build
+docker build -t tu_tizen_docker:TZ4.6 .
+# run with shell
+docker run -it --rm -v /home/developer tu_tizen_docker:TZ4.6
+# check images
+docker images
+REPOSITORY              TAG          IMAGE ID       CREATED          SIZE
+tu_tizen_docker         TZ4.6        aba5b9808a97   21 minutes ago   1.64GB
+tu_tizen_docker         Dockerfile   785ed4ba5706   2 days ago       1.58GB
+```
 
 ## Install TV extensions
 
