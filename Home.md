@@ -14,6 +14,14 @@ tu_tizen_docker         TZ4.6        aba5b9808a97   21 minutes ago   1.64GB
 tu_tizen_docker         Dockerfile   785ed4ba5706   2 days ago       1.58GB
 ```
 
+## Tizen CLI Info
+
+https://docs.tizen.org/application/tizen-studio/tizen-core/tizen-core-cli/
+
+```bash
+tizen list web-project
+```
+
 ## Install TV extensions
 
 https://medium.com/mobile-application-security-testing-with-nowsecure/how-to-install-tizen-studio-with-cli-207386dc1f82
